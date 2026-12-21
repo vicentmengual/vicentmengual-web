@@ -517,5 +517,11 @@ document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
  window.scrollTo(0,0);
 })();
 </script>
+
+<script>
+window.goatcounter={path:function(p){return location.pathname+location.search}};
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.dl');if(!a||!window.goatcounter||!window.goatcounter.count)return;var f=decodeURIComponent(a.getAttribute('href').split('/').pop());var h=a.closest('.cp');var n=h?h.querySelector('h3').textContent:f;var t=/-parts\.pdf$/.test(f)?'Parts':'Partitura';window.goatcounter.count({path:'descarrega/'+f,title:n+' · '+t,event:true});});
+</script>
+<script data-goatcounter="https://vicentmengual.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

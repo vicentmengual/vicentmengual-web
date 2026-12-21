@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vicent Mengual · Director</title>
+<meta name="claude:search" content="Pàgina web personal d'un director musical, pedagog i gestor cultural, en valencià i castellà. Inclou biografia, premis, bandes que dirigeix, projectes, composicions amb descàrrega, docència, galeria, vídeos i contacte. Estil sobri i modern en blanc i negre, com la web d'un director d'orquestra.">
+<meta name="description" content="Vicent Mengual Caudeli, director musical, pedagog i gestor cultural.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#141414;--mute:#5d5d5d;--line:#e3e3e3;--gold:var(--ink);--inv:var(--bg);--dark:#000;--on-dark:#fff;--serif:"Inter Tight",Inter,system-ui,sans-serif}
+:root[data-theme=dark]{--bg:#0b0b0b;--ink:#f5f5f5;--mute:#9a9a9a;--line:#262626}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121212;--ink:#efece6;--mute:#a7a39b;--line:#2b2a27}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+html[lang=ca] [data-l=es],html[lang=es] [data-l=ca]{display:none}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.05;letter-spacing:-.02em;margin:0}
+header,.hero,#agrupacions,#contacte,.card.new{--gold:#fff;--inv:#000}
+h2{font-size:clamp(34px,5vw,52px)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:88px 0}
+a{color:inherit}
+.kick{color:var(--mute);font-size:14px;font-weight:500;margin:0 0 14px}
+.hero .kick,#agrupacions .kick,#contacte .kick{color:#9a9a9a}
+.ph{background:#161616;color:#6f6f6f;display:grid;place-items:center;font-size:13px;text-align:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:rgba(0,0,0,.92);backdrop-filter:blur(8px);color:var(--on-dark)}
+header .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.logo{font-family:var(--serif);font-size:22px;text-decoration:none;white-space:nowrap}
+.logo{font-weight:600;letter-spacing:-.01em}.logo b{font-weight:300}
+nav{display:flex;gap:22px;margin-left:auto;font-size:14px}
+nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
+.lang{display:flex;border:1px solid #333;border-radius:20px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--on-dark);font:600 13px Inter,sans-serif;padding:8px 12px;min-height:36px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:#000}
+.menu{display:none;background:none;border:0;color:var(--on-dark);font-size:26px;width:44px;height:44px;cursor:pointer}
+@media(max-width:900px){nav{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:#000;padding:8px 20px 20px}nav.open{display:flex}nav a{padding:12px 0;font-size:17px;border-bottom:1px solid #1c1c1c}.menu{display:block;margin-left:auto}.lang{margin-left:0}}
+</style>
+<header>
+ <div class="wrap">
+  <a class="logo" href="#inici">Vicent <b>Mengual</b></a>
+  <nav id="nav">
+   <a href="#bio"><span data-l="ca">Biografia</span><span data-l="es">Biografía</span></a>
+   <a href="#agrupacions"><span data-l="ca">Agrupacions</span><span data-l="es">Agrupaciones</span></a>
+   <a href="#projectes"><span data-l="ca">Projectes</span><span data-l="es">Proyectos</span></a>
+   <a href="#academia">ADMUAM</a>
+   <a href="#agenda">Agenda</a>
+   <a href="#composicions"><span data-l="ca">Composicions</span><span data-l="es">Composiciones</span></a>
+   <a href="#docencia"><span data-l="ca">Docència</span><span data-l="es">Docencia</span></a>
+   <a href="#galeria"><span data-l="ca">Galeria</span><span data-l="es">Galería</span></a>
+   <a href="#videos"><span data-l="ca">Vídeos</span><span data-l="es">Vídeos</span></a>
+   <a href="#blog">Blog</a>
+   <a href="#contacte"><span data-l="ca">Contacte</span><span data-l="es">Contacto</span></a>
+  </nav>
+  <button class="menu" id="menu" aria-label="Menú" aria-expanded="false">☰</button>
+  <div class="lang"><button id="b-ca" aria-pressed="true">VAL</button><button id="b-es" aria-pressed="false">CAS</button></div>
+ </div>
+</header>
+
+<style>
+.hero{background:var(--dark);color:var(--on-dark);padding:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center;min-height:min(86vh,760px);padding-top:40px;padding-bottom:40px}
+.hero h1{font-size:clamp(52px,8vw,104px);letter-spacing:-.01em}
+.hero h1 i{font-style:normal;font-weight:300}
+.hero .role{font-size:18px;color:#b5b5b5;margin:22px 0 32px;max-width:30em}
+.btn{display:inline-block;background:var(--gold);color:var(--inv);text-decoration:none;font-weight:600;padding:14px 26px;border-radius:2px;min-height:44px}
+.btn.o{background:none;color:var(--on-dark);border:1px solid #444;margin-left:10px}
+.portrait{aspect-ratio:4/5;position:relative;border-radius:2px;overflow:hidden}
+.portrait img,.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.portrait img{object-position:50% 30%}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr;gap:28px}.portrait{aspect-ratio:1/1;order:-1}.btn.o{margin:10px 0 0}}
+</style>
+<section class="hero" id="inici">
+ <div class="wrap">
+  <div>
+   <p class="kick"><span data-l="ca">Director musical · Pedagog · Gestor cultural</span><span data-l="es">Director musical · Pedagogo · Gestor cultural</span></p>
+   <h1>Vicent<br><i>Mengual</i> Caudeli</h1>
+   <p class="role"><span data-l="ca">Director titular de la Unió Artístic Musical Sant Francesc de Borja de Gandia i de l'Associació Musical d'El Verger. Professor de direcció i orquestra al CPM «Josep Climent» d'Oliva.</span><span data-l="es">Director titular de la Unió Artístic Musical Sant Francesc de Borja de Gandia y de la Associació Musical d'El Verger. Profesor de dirección y orquesta en el CPM «Josep Climent» de Oliva.</span></p>
+   <a class="btn" href="#bio"><span data-l="ca">Coneix la trajectòria</span><span data-l="es">Conoce la trayectoria</span></a><a class="btn o" href="#contacte"><span data-l="ca">Contacte</span><span data-l="es">Contacto</span></a>
+  </div>
+  <div class="portrait"><img src="img/retrat.jpg" alt="Vicent Mengual Caudeli amb la batuta" width="1592" height="1600" fetchpriority="high"></div>
+ </div>
+</section>
+
+<style>
+.bio{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:64px}
+.bio p{font-size:17px;max-width:62ch;color:var(--ink)}
+.bio .lead{font-family:var(--serif);font-weight:300;font-size:clamp(22px,2.8vw,28px);line-height:1.35;margin-top:20px}
+.prizes{border-top:2px solid var(--ink);padding-top:22px}
+.prize{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.prize b{font-family:var(--serif);font-size:44px;line-height:1;color:var(--ink);font-weight:300}
+.prize small{display:block;color:var(--mute);font-size:14px}
+.prizes h3{font-size:30px}
+.biof{aspect-ratio:1/1;margin:-22px 0 28px}
+.tl{margin-top:64px}
+.tl h3{font-size:30px;margin-bottom:16px}
+.tl ol{list-style:none;padding:0;margin:0;border-top:2px solid var(--ink)}
+.tl li{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:8px 24px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.tl .yr{color:var(--mute);font-size:15px}
+.tl .bn{font-family:var(--serif);font-size:clamp(19px,2.2vw,24px);font-weight:500}
+.tl .jov{color:var(--mute);margin-top:18px;max-width:70ch}
+@media(max-width:600px){.tl li{grid-template-columns:1fr}}
+@media(max-width:800px){.bio{grid-template-columns:1fr;gap:40px}}
+</style>
+<section id="bio">
+ <div class="wrap bio">
+  <div>
+   <p class="kick"><span data-l="ca">Biografia</span><span data-l="es">Biografía</span></p>
+   <h2><span data-l="ca">Una vida al podi</span><span data-l="es">Una vida en el podio</span></h2>
+   <p class="lead"><span data-l="ca">Director, docent i impulsor de projectes que posen la música de banda i d'orquestra al centre de la seua comunitat.</span><span data-l="es">Director, docente e impulsor de proyectos que sitúan la música de banda y de orquesta en el centro de su comunidad.</span></p>
+   <p><span data-l="ca">Vicent Mengual Caudeli es forma al Conservatori Superior de Música «Salvador Seguí» de Castelló amb Salvador Tarrasó i Juan Bautista Abad, i obté la qualificació més alta de la seua promoció. Paral·lelament estudia cinc anys Direcció de Banda a l'Escola Comarcal de Joventuts Musicals de la Vall d'Albaida amb José Rafael Pascual-Vilaplana, Ramón García Soler, Juan Alborch, Tomás Gilabert i Juan José Silvestre.</span><span data-l="es">Vicent Mengual Caudeli se forma en el Conservatorio Superior de Música «Salvador Seguí» de Castellón con Salvador Tarrasó y Juan Bautista Abad, y obtiene la calificación más alta de su promoción. Paralelamente estudia cinco años Dirección de Banda en la Escuela Comarcal de Joventuts Musicals de la Vall d'Albaida con José Rafael Pascual-Vilaplana, Ramón García Soler, Juan Alborch, Tomás Gilabert y Juan José Silvestre.</span></p>
+   <p><span data-l="ca">Obté el Títol Superior de Direcció al Conservatori Superior de Música de Galícia amb les màximes qualificacions i el Màster en Direcció Simfònica, Vocal i Instrumental al CSEM «Katarina Gurska» de Madrid amb Cristóbal Soler, sent el director més jove de l'Estat a aconseguir aquesta titulació. Completa la seua formació orquestral amb el postgrau de la Italian Conducting Academy de Milà, amb Gilberto Serembe, i el de l'Acadèmia Internacional de Direcció Orquestral «José Collado», amb Arturo Tamayo, José Luis Temes, Sergio Alapont, Rubén Gimeno, Yi Chen-Li, Roberto Forés, John Carewe i Cristóbal Soler. Ha rebut classes també de Thomas Doss, Alex Schillings, Rafael Sanz-Espert i Enrique García Asensio.</span><span data-l="es">Obtiene el Título Superior de Dirección en el Conservatorio Superior de Música de Galicia con las máximas calificaciones y el Máster en Dirección Sinfónica, Vocal e Instrumental en el CSEM «Katarina Gurska» de Madrid con Cristóbal Soler, siendo el director más joven del Estado en lograr esta titulación. Completa su formación orquestal con el posgrado de la Italian Conducting Academy de Milán, con Gilberto Serembe, y el de la Academia Internacional de Dirección Orquestal «José Collado», con Arturo Tamayo, José Luis Temes, Sergio Alapont, Rubén Gimeno, Yi Chen-Li, Roberto Forés, John Carewe y Cristóbal Soler. Ha recibido clases también de Thomas Doss, Alex Schillings, Rafael Sanz-Espert y Enrique García Asensio.</span></p>
+   <p><span data-l="ca">Ha sigut director assistent de la Jove Orquestra Nacional d'Espanya, el Cor i Orquestra de RTVE, la Banda Municipal de Madrid, l'Orquestra de la Setmana de Música Religiosa de Conca, l'Orquestra Simfònica ESMAR, l'Orquestra CullerArts i la Jove Orquestra Simfònica de la FSMCV (2020–2022). Ha dirigit concerts amb l'Orquestra de la Setmana de Música Religiosa de Conca, l'ensemble Harmonie Music i l'Orquestra CullerArts.</span><span data-l="es">Ha sido director asistente de la Joven Orquesta Nacional de España, el Coro y Orquesta de RTVE, la Banda Municipal de Madrid, la Orquesta de la Semana de Música Religiosa de Cuenca, la Orquesta Sinfónica ESMAR, la Orquesta CullerArts y la Jove Orquestra Simfònica de la FSMCV (2020–2022). Ha dirigido conciertos con la Orquesta de la Semana de Música Religiosa de Cuenca, el ensemble Harmonie Music y la Orquesta CullerArts.</span></p>
+   <p><span data-l="ca">Com a gestor cultural ha organitzat les Jornades Internacionals de Direcció Musical «Cristóbal Soler», dirigeix el Campus Musical Vicky Foods i és director i gerent de l'Orquestra Simfònica «Victoria Fernández». El 2021 va coordinar la programació musical de La Marina de València, amb els cicles «Clàssica a la Pèrgola», «Clàssica als Tinglados» i «De la Marina al Món», i el 2022 i 2023 el cicle de bandes «A la Banda de la Música» de Gandia.</span><span data-l="es">Como gestor cultural ha organizado las Jornadas Internacionales de Dirección Musical «Cristóbal Soler», dirige el Campus Musical Vicky Foods y es director y gerente de la Orquesta Sinfónica «Victoria Fernández». En 2021 coordinó la programación musical de La Marina de València, con los ciclos «Clàssica a la Pèrgola», «Clàssica als Tinglados» y «De la Marina al Món», y en 2022 y 2023 el ciclo de bandas «A la Banda de la Música» de Gandia.</span></p>
+   <p><span data-l="ca">És professor d'Orquestra a la xarxa de conservatoris públics de la Generalitat Valenciana, actualment al CPM «Josep Climent» d'Oliva. La seua formació es completa amb el Màster en Formació del Professorat (Universitat de València), el Postgrau en Gestió Empresarial de la Música (Universitat de València), el Màster en Gestió Cultural (UOC i Universitat de Girona) i el títol d'Expert Universitari en Neurociència de la Música (Universitat de Lleida).</span><span data-l="es">Es profesor de Orquesta en la red de conservatorios públicos de la Generalitat Valenciana, actualmente en el CPM «Josep Climent» de Oliva. Su formación se completa con el Máster en Formación del Profesorado (Universitat de València), el Posgrado en Gestión Empresarial de la Música (Universitat de València), el Máster en Gestión Cultural (UOC y Universitat de Girona) y el título de Experto Universitario en Neurociencia de la Música (Universitat de Lleida).</span></p>
+  </div>
+  <div class="prizes">
+   <div class="ph biof"><img src="img/escenari.jpg" alt="Vicent Mengual dirigint" loading="lazy"></div>
+   <h3><span data-l="ca">Premis</span><span data-l="es">Premios</span></h3>
+   <div class="prize"><b>2n</b><div><span data-l="ca">137 Certamen Internacional de Bandes de Música «Ciutat de València»</span><span data-l="es">137 Certamen Internacional de Bandas de Música «Ciutat de València»</span><small>Associació Musical d'El Verger</small></div></div>
+   <div class="prize"><b>2n</b><div><span data-l="ca">VII Certamen de Música Festera d'Agost</span><span data-l="es">VII Certamen de Música Festera de Agost</span><small>Ateneu Musical de Rafelguaraf</small></div></div>
+   <div class="prize"><b style="font-size:34px">2017</b><div><span data-l="ca">Premi Hermes al Director i Compositor</span><span data-l="es">Premio Hermes al Director y Compositor</span><small>FSMCV Safor-Valldigna</small></div></div>
+  </div>
+ </div>
+ <div class="wrap tl">
+  <h3><span data-l="ca">Bandes dirigides</span><span data-l="es">Bandas dirigidas</span></h3>
+  <ol><li><span class="yr">2025 – <span data-l="ca">actualitat</span><span data-l="es">actualidad</span></span><span class="bn">Unió Artístic Musical Sant Francesc de Borja de Gandia</span></li><li><span class="yr">2022 – <span data-l="ca">actualitat</span><span data-l="es">actualidad</span></span><span class="bn">Associació Musical d'El Verger</span></li><li><span class="yr">2023 – 2026 </span><span class="bn">Ateneu Musical de Rafelguaraf</span></li><li><span class="yr">2018 – 2023 </span><span class="bn">Societat Musical de Benirredrà</span></li><li><span class="yr">2017 – 2018 </span><span class="bn">Unió Musical de Tàrbena</span></li><li><span class="yr">2015 – 2017 </span><span class="bn">Unió Musical d'Aielo de Malferit</span></li></ol>
+  <p class="jov"><span data-l="ca">Ha dirigit també les bandes joves de la UM Santa Cecília de l'Alqueria de la Comtessa, l'AM Santa Cecília d'Ador, l'AAM Santa Bàrbara de Piles i la UM d'Aielo de Malferit.</span><span data-l="es">Ha dirigido también las bandas jóvenes de la UM Santa Cecília de l'Alqueria de la Comtessa, la AM Santa Cecília d'Ador, la AAM Santa Bàrbara de Piles y la UM d'Aielo de Malferit.</span></p>
+ </div>
+</section>
+
+<style>
+#agrupacions{background:var(--dark);color:var(--on-dark)}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:2px;margin-top:44px;background:#222}
+.g{background:var(--dark);display:flex;flex-direction:column}
+.g .ph{aspect-ratio:3/2}
+.g .ph.logo{background:#fff;padding:18px}
+.g .ph.logo img{object-fit:contain}
+.g div.t{padding:24px 24px 30px}
+.g h3{font-size:28px;margin-bottom:8px}
+.g p{color:#a5a5a5;margin:0;font-size:15px}
+.g em{display:block;color:#8a8a8a;font-style:normal;font-size:13px;font-weight:500;margin-bottom:10px}
+</style>
+<section id="agrupacions">
+ <div class="wrap">
+  <p class="kick"><span data-l="ca">Agrupacions</span><span data-l="es">Agrupaciones</span></p>
+  <h2><span data-l="ca">Les bandes que dirigeix</span><span data-l="es">Las bandas que dirige</span></h2>
+  <div class="groups" id="groups"></div>
+ </div>
+</section>
+
+<style>
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:2px;margin-top:44px;background:var(--line);border:2px solid var(--line)}
+.pj{background:var(--bg);display:flex;flex-direction:column}
+.pj .ph{aspect-ratio:4/3}
+.pj .ph.logo{background:#fff;padding:20px}
+.pj .ph.logo img{object-fit:contain}
+.pj .t{padding:26px 26px 32px;display:flex;flex-direction:column;flex:1}
+.pj h3{font-size:28px;margin-bottom:10px}
+.pj p{color:var(--mute);margin:0 0 20px}
+.pj em{display:block;font-style:normal;font-size:13px;font-weight:500;color:var(--mute);margin-bottom:10px}
+.pj .btn{margin-top:auto;align-self:flex-start}
+</style>
+<section id="projectes">
+ <div class="wrap">
+  <p class="kick"><span data-l="ca">Projectes</span><span data-l="es">Proyectos</span></p>
+  <h2><span data-l="ca">Idees que fan comunitat</span><span data-l="es">Ideas que hacen comunidad</span></h2>
+  <div class="proj" id="proj"></div>
+ </div>
+</section>
+
+<style>
+#academia{background:var(--dark);color:var(--on-dark)}
+.ac{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:start}
+.ac .lead3{font-family:var(--serif);font-weight:300;font-size:clamp(22px,2.8vw,30px);line-height:1.3;margin:20px 0 0;color:#fff}
+.ac p{color:#b5b5b5}
+.pill{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:#2a2a2a;margin-top:32px}
+.pill div{background:var(--dark);padding:20px 18px}
+.pill b{display:block;font-family:var(--serif);font-size:20px;color:#fff;margin-bottom:6px}
+.pill div>span{font-size:14px;color:#9a9a9a}
+.adlogo{background:#fff;padding:20px 24px;margin-bottom:24px}
+.adlogo img{display:block;width:100%;height:auto}
+.jd{border:1px solid #fff;padding:30px}
+.jd .k2{font-size:13px;color:#9a9a9a;margin:0 0 10px}
+.jd h3{font-size:clamp(28px,3.4vw,40px);color:#fff}
+.jd .when{font-family:var(--serif);font-size:24px;font-weight:300;margin:14px 0 0;color:#fff}
+.ses{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;background:#2a2a2a}
+.ses li{background:var(--dark);padding:14px 6px;text-align:center}
+.ses b{display:block;font-family:var(--serif);font-size:28px;font-weight:300;color:#fff}
+.ses span{font-size:12px;color:#9a9a9a}
+.sp{margin-top:28px;font-size:14px;color:#9a9a9a}
+.sp strong{color:#fff;font-weight:500}
+@media(max-width:860px){.ac{grid-template-columns:1fr}}
+@media(max-width:560px){.pill{grid-template-columns:1fr}.ses{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section id="academia">
+ <div class="wrap ac">
+  <div>
+   <p class="kick">ADMUAM</p>
+   <h2><span data-l="ca">Acadèmia de Direcció Musical</span><span data-l="es">Academia de Dirección Musical</span></h2>
+   <p class="lead3"><span data-l="ca">Aprendre a dirigir amb el cap i el cor: tècnica, lideratge i gestió emocional davant d'una banda real.</span><span data-l="es">Aprender a dirigir con la cabeza y el corazón: técnica, liderazgo y gestión emocional ante una banda real.</span></p>
+   <p><span data-l="ca">L'acadèmia de la Unió Artístic Musical Sant Francesc de Borja de Gandia va nàixer quan un grup de músics de la banda va demanar a Vicent Mengual nocions de direcció. Hui és un curs complet que combina tècnica de gest, preparació de partitura, planificació d'assajos, repertori i gestió de grups, amb material didàctic propi.</span><span data-l="es">La academia de la Unió Artístic Musical Sant Francesc de Borja de Gandia nació cuando un grupo de músicos de la banda pidió a Vicent Mengual nociones de dirección. Hoy es un curso completo que combina técnica de gesto, preparación de partitura, planificación de ensayos, repertorio y gestión de grupos, con material didáctico propio.</span></p>
+   <div class="pill">
+    <div><b><span data-l="ca">9 sessions</span><span data-l="es">9 sesiones</span></b><span><span data-l="ca">Un diumenge al mes, de 10.00 a 13.00 h</span><span data-l="es">Un domingo al mes, de 10.00 a 13.00 h</span></span></div>
+    <div><b><span data-l="ca">Nivell I</span><span data-l="es">Nivel I</span></b><span><span data-l="ca">Curs 2026/27. El curs vinent, Nivell II</span><span data-l="es">Curso 2026/27. El próximo curso, Nivel II</span></span></div>
+    <div><b>Gandia</b><span><span data-l="ca">Carrer Abat Sola, 32</span><span data-l="es">Calle Abad Sola, 32</span></span></div>
+   </div>
+   <p class="kick" style="margin-top:32px;color:#9a9a9a"><span data-l="ca">Pròximes sessions · 2027</span><span data-l="es">Próximas sesiones · 2027</span></p>
+   <ol class="ses"><li><b>17</b><span><span data-l="ca">gen</span><span data-l="es">ene</span></span></li><li><b>14</b><span><span data-l="ca">febr</span><span data-l="es">feb</span></span></li><li><b>7</b><span><span data-l="ca">març</span><span data-l="es">mar</span></span></li><li><b>25</b><span><span data-l="ca">abr</span><span data-l="es">abr</span></span></li><li><b>16</b><span><span data-l="ca">maig</span><span data-l="es">may</span></span></li><li><b>20</b><span><span data-l="ca">juny</span><span data-l="es">jun</span></span></li></ol>
+  </div>
+  <div>
+   <div class="adlogo"><img src="img/logo-admuam.jpg" alt="ADMUAM · Acadèmia de Direcció Musical U.A.M." width="1400" height="700"></div>
+   <div class="jd">
+    <p class="k2"><span data-l="ca">Cloenda del curs</span><span data-l="es">Clausura del curso</span></p>
+    <h3><span data-l="ca">Jornades de Direcció Musical</span><span data-l="es">Jornadas de Dirección Musical</span></h3>
+    <p class="when"><span data-l="ca">Del 5 al 9 de juliol de 2027</span><span data-l="es">Del 5 al 9 de julio de 2027</span></p>
+    <p><span data-l="ca">Cinc dies intensius amb el mestre <strong style='color:#fff;font-weight:500'>José Rafael Pascual-Vilaplana</strong> i la banda de la UAM, amb alumnes actius i oients. Concert de cloenda el divendres 9 de juliol, dins del cicle «Una Mar de Músiques» de l'Ajuntament de Gandia.</span><span data-l="es">Cinco días intensivos con el maestro <strong style='color:#fff;font-weight:500'>José Rafael Pascual-Vilaplana</strong> y la banda de la UAM, con alumnos activos y oyentes. Concierto de clausura el viernes 9 de julio, dentro del ciclo «Una Mar de Músiques» del Ajuntament de Gandia.</span></p>
+    <a class="btn" href="#contacte" style="margin-top:12px"><span data-l="ca">Sol·licita informació</span><span data-l="es">Solicita información</span></a>
+   </div>
+   <p class="sp"><span data-l="ca">Amb el suport de</span><span data-l="es">Con el apoyo de</span> <strong>Fundació Vicky Foods</strong>, <strong>Hotel Borgia</strong> <span data-l="ca">i</span><span data-l="es">y</span> <strong>Teika</strong>.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+#agenda{background:var(--bg)}
+.ag{list-style:none;padding:0;margin:40px 0 0;border-top:2px solid var(--ink)}
+.ag li{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:8px 24px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.ag .d{font-family:var(--serif);line-height:1}
+.ag .d b{display:block;font-size:44px;font-weight:300}
+.ag .d span{font-size:14px;color:var(--mute)}
+.ag h3{font-size:clamp(20px,2.4vw,26px)}
+.ag p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.ag .tg{font-size:12px;font-weight:600;border:1px solid var(--ink);border-radius:20px;padding:5px 12px;white-space:nowrap}
+.ag-empty{color:var(--mute);margin-top:24px}
+.agb{margin-top:28px;border:0;cursor:pointer;font-size:15px}
+@media(max-width:600px){.ag li{grid-template-columns:72px minmax(0,1fr)}.ag .tg{grid-column:2;justify-self:start}.ag .d b{font-size:36px}}
+</style>
+<section id="agenda">
+ <div class="wrap">
+  <p class="kick">Agenda</p>
+  <h2><span data-l="ca">Pròxims concerts</span><span data-l="es">Próximos conciertos</span></h2>
+  <ol class="ag" id="ag"></ol>
+  <button type="button" class="btn agb" id="agb" hidden><span data-l="ca">Veure tota l'agenda</span><span data-l="es">Ver toda la agenda</span></button>
+ </div>
+</section>
+
+<style>
+#composicions{background:var(--dark);color:var(--on-dark)}
+.comp{margin-top:40px;border-top:1px solid #333}
+.cp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 24px;align-items:center;padding:22px 0;border-bottom:1px solid #333}
+.cp h3{font-size:clamp(24px,3vw,32px)}
+.cp small{display:block;color:#8a8a8a;font-size:14px;margin-top:6px}
+.dl{display:inline-flex;align-items:center;gap:8px;border:1px solid #fff;color:#fff;text-decoration:none;padding:11px 18px;min-height:44px;font-weight:500;font-size:14px;white-space:nowrap}
+.dl:hover{background:#fff;color:#000}
+.dls{display:flex;gap:8px;flex-wrap:wrap}
+.lead2{color:#b5b5b5;margin:16px 0 0;max-width:52ch}
+.cf{display:flex;gap:8px;overflow-x:auto;margin-top:28px;padding-bottom:4px}
+.cf button{flex:none;background:none;border:1px solid #444;color:#ddd;font:500 14px Inter,sans-serif;padding:10px 16px;min-height:44px;border-radius:22px;cursor:pointer}
+.cf button b{font-weight:400;color:#888;margin-left:4px}
+.cf button[aria-pressed=true]{background:#fff;color:#000;border-color:#fff}
+.cf button[aria-pressed=true] b{color:#666}
+@media(max-width:560px){.cp{grid-template-columns:1fr}}
+</style>
+<section id="composicions">
+ <div class="wrap">
+  <p class="kick"><span data-l="ca">Composicions</span><span data-l="es">Composiciones</span></p>
+  <h2><span data-l="ca">Obra pròpia</span><span data-l="es">Obra propia</span></h2>
+  <p class="lead2"><span data-l="ca">Partitures i parts per a banda, de descàrrega lliure en PDF.</span><span data-l="es">Partituras y partes para banda, de descarga libre en PDF.</span></p>
+  <div class="cf" id="cfilter" role="toolbar"></div>
+  <div class="comp" id="comp"></div>
+ </div>
+</section>
+
+<style>
+.doc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px;align-items:center}
+.doc .ph{aspect-ratio:4/3}
+.doc ul{list-style:none;padding:0;margin:24px 0 0;border-top:1px solid var(--line)}
+.doc li{padding:14px 0;border-bottom:1px solid var(--line);font-size:18px}
+@media(max-width:800px){.doc{grid-template-columns:1fr;gap:28px}}
+</style>
+<section id="docencia">
+ <div class="wrap doc">
+  <div>
+   <p class="kick"><span data-l="ca">Docència</span><span data-l="es">Docencia</span></p>
+   <h2>CPM «Josep Climent» d'Oliva</h2>
+   <p style="color:var(--mute);margin-top:18px;max-width:46ch"><span data-l="ca">Professor al Conservatori Professional de Música d'Oliva, on forma els joves músics en el treball de conjunt i la direcció.</span><span data-l="es">Profesor en el Conservatorio Profesional de Música de Oliva, donde forma a los jóvenes músicos en el trabajo de conjunto y la dirección.</span></p>
+   <ul><li><span data-l="ca">Orquestra</span><span data-l="es">Orquesta</span></li><li>Banda</li><li><span data-l="ca">Fonaments de Direcció</span><span data-l="es">Fundamentos de Dirección</span></li></ul>
+  </div>
+  <div class="ph"><img src="img/dirigint-2.jpg" alt="Vicent Mengual dirigint l'orquestra" loading="lazy"></div>
+ </div>
+</section>
+
+<style>
+#galeria{background:#f2f2f2;color:#141414;padding-bottom:60px}
+:root[data-theme=dark] #galeria{background:#141414;color:var(--ink)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #galeria{background:#141414;color:var(--ink)}}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:36px;padding-bottom:12px}
+.gal .ph{flex:0 0 min(78%,420px);aspect-ratio:4/3;scroll-snap-align:start;border-radius:2px}
+.arrows{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+.arrows button{width:44px;height:44px;border:1px solid currentColor;background:none;color:inherit;font-size:18px;cursor:pointer;border-radius:50%}
+</style>
+<section id="galeria">
+ <div class="wrap">
+  <p class="kick"><span data-l="ca">Galeria</span><span data-l="es">Galería</span></p>
+  <h2><span data-l="ca">Moments</span><span data-l="es">Momentos</span></h2>
+  <div class="gal" id="gal"></div>
+  <p style="font-size:13px;color:var(--mute);margin:10px 0 0"><span data-l="ca">Fotografies: © Àlex Oltra, Natxo Francés i Víctor Valls.</span><span data-l="es">Fotografías: © Àlex Oltra, Natxo Francés y Víctor Valls.</span></p>
+  <div class="arrows"><button id="prev" aria-label="Anterior">←</button><button id="next" aria-label="Següent">→</button></div>
+ </div>
+</section>
+
+<style>
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:40px}
+.vid .ph{aspect-ratio:16/9;position:relative;overflow:hidden;background:#111}
+.vid button{all:unset;cursor:pointer;position:absolute;inset:0;display:grid;place-items:center}
+.vid button img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85;transition:opacity .2s}
+.vid button:hover img{opacity:1}
+.vid button span{position:relative;width:64px;height:64px;border-radius:50%;background:rgba(0,0,0,.6);border:1.5px solid #fff;display:grid;place-items:center}
+.vid button span::before{content:"";border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent #fff;margin-left:5px}
+.vid button:focus-visible{outline:2px solid currentColor;outline-offset:-4px}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vid h3{font-size:22px;margin-top:14px}
+.vid p{margin:6px 0 0;color:var(--mute);font-size:14px}
+.vid a{font-size:13px;color:var(--mute)}
+</style>
+<section id="videos">
+ <div class="wrap">
+  <p class="kick"><span data-l="ca">Vídeos</span><span data-l="es">Vídeos</span></p>
+  <h2><span data-l="ca">Escolta</span><span data-l="es">Escucha</span></h2>
+  <div class="vids" id="vids"></div>
+ </div>
+</section>
+
+<style>
+#blog{background:#f2f2f2;color:#141414}
+:root[data-theme=dark] #blog{background:#141414;color:var(--ink)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #blog{background:#141414;color:var(--ink)}}
+.post{max-width:760px;margin-top:40px;border-top:2px solid currentColor;padding-top:28px}
+.post .meta{font-size:14px;color:var(--mute);margin:0 0 10px}
+.post h3{font-size:clamp(28px,3.6vw,42px)}
+.post .ex{font-family:var(--serif);font-weight:300;font-size:clamp(19px,2.2vw,23px);line-height:1.4;margin:16px 0 0}
+.post .full p{font-size:17px;line-height:1.7;margin:0 0 18px}
+.post .full{margin-top:22px}
+.post .sig{font-family:var(--serif);font-size:20px;margin-top:8px}
+.post .rd{margin-top:22px;border:0;cursor:pointer;font-size:15px}
+</style>
+<section id="blog">
+ <div class="wrap">
+  <p class="kick">Blog</p>
+  <h2><span data-l="ca">Des del faristol</span><span data-l="es">Desde el atril</span></h2>
+  <article class="post" id="benvinguda">
+   <p class="meta"><span data-l="ca">21 de desembre de 2026 · Presentació</span><span data-l="es">21 de diciembre de 2026 · Presentación</span></p>
+   <h3><span data-l="ca">Benvinguts: per què naix aquesta web</span><span data-l="es">Bienvenidos: por qué nace esta web</span></h3>
+   <p class="ex"><span data-l="ca">Direcció, docència, composició i gestió cultural, per fi en un mateix lloc. Vos explique per què he creat aquest espai i què hi trobareu.</span><span data-l="es">Dirección, docencia, composición y gestión cultural, por fin en un mismo lugar. Os cuento por qué he creado este espacio y qué encontraréis en él.</span></p>
+   <div class="full" id="bfull" hidden><p><span data-l="ca">Fa temps que em rondava pel cap la idea de tindre un lloc propi on reunir tot allò que faig. La direcció, la docència, la composició i la gestió cultural formen part d'una mateixa manera d'entendre la música, però fins ara cada cosa vivia en un racó diferent: un vídeo a YouTube, una partitura en una carpeta, una data en un grup de WhatsApp. Aquesta web naix per a posar-ho tot en ordre i, sobretot, per a compartir-ho.</span><span data-l="es">Hacía tiempo que me rondaba la idea de tener un lugar propio donde reunir todo lo que hago. La dirección, la docencia, la composición y la gestión cultural forman parte de una misma manera de entender la música, pero hasta ahora cada cosa vivía en un rincón distinto: un vídeo en YouTube, una partitura en una carpeta, una fecha en un grupo de WhatsApp. Esta web nace para ponerlo todo en orden y, sobre todo, para compartirlo.</span></p><p><span data-l="ca"><strong>Per què ara?</strong> Perquè cada vegada són més les persones que em pregunten per una partitura, per una data de concert o per com poden formar-se en direcció. Les bandes de música i les societats musicals són una xarxa preciosa i molt nostra, i crec que tot el que fem dins d'ella guanya valor quan es pot trobar, consultar i aprofitar fàcilment.</span><span data-l="es"><strong>¿Por qué ahora?</strong> Porque cada vez son más las personas que me preguntan por una partitura, por una fecha de concierto o por cómo formarse en dirección. Las bandas de música y las sociedades musicales son una red preciosa y muy nuestra, y creo que todo lo que hacemos dentro de ella gana valor cuando se puede encontrar, consultar y aprovechar fácilmente.</span></p><p><span data-l="ca"><strong>Què hi trobareu?</strong> La meua trajectòria i les formacions que dirigisc —la Unió Artístic Musical Sant Francesc de Borja de Gandia i l'Associació Musical d'El Verger—, els projectes en què estic implicat, com el Campus Musical Vicky Foods, l'Orquestra Simfònica «Victoria Fernández» o l'Acadèmia de Direcció Musical ADMUAM, l'agenda de concerts i una selecció de vídeos.</span><span data-l="es"><strong>¿Qué encontraréis?</strong> Mi trayectoria y las formaciones que dirijo —la Unió Artístic Musical Sant Francesc de Borja de Gandia y la Associació Musical d'El Verger—, los proyectos en los que estoy implicado, como el Campus Musical Vicky Foods, la Orquesta Sinfónica «Victoria Fernández» o la Academia de Dirección Musical ADMUAM, la agenda de conciertos y una selección de vídeos.</span></p><p><span data-l="ca">Hi ha un apartat que m'il·lusiona especialment: el de les composicions. Hi he penjat les partitures i les parts dels meus pasdobles, marxes cristianes, marxes mores i marxes de processó perquè qualsevol banda les puga descarregar lliurement. La música està feta per a sonar, i no hi ha millor destí per a una partitura que els faristols d'una banda.</span><span data-l="es">Hay un apartado que me ilusiona especialmente: el de las composiciones. He colgado las partituras y las partes de mis pasodobles, marchas cristianas, marchas moras y marchas de procesión para que cualquier banda pueda descargarlas libremente. La música está hecha para sonar, y no hay mejor destino para una partitura que los atriles de una banda.</span></p><p><span data-l="ca"><strong>I aquest blog?</strong> Vull que siga un espai per a pensar en veu alta: reflexions sobre direcció i assaig, sobre pedagogia, sobre repertori, sobre la gestió de les nostres societats musicals i sobre allò que la neurociència ens explica de la música i de les persones que la fan. Articles curts, sense pretensions, escrits des del faristol i des de l'aula.</span><span data-l="es"><strong>¿Y este blog?</strong> Quiero que sea un espacio para pensar en voz alta: reflexiones sobre dirección y ensayo, sobre pedagogía, sobre repertorio, sobre la gestión de nuestras sociedades musicales y sobre lo que la neurociencia nos cuenta de la música y de las personas que la hacen. Artículos breves, sin pretensiones, escritos desde el atril y desde el aula.</span></p><p><span data-l="ca">Gràcies per passar per ací. Espere que aquesta web siga útil, que vos acoste una mica més a la música que fem i que siga també un punt de trobada. Les portes estan obertes: si voleu escriure'm, compartir una idea o proposar un projecte, ho podeu fer des de l'apartat de contacte.</span><span data-l="es">Gracias por pasar por aquí. Espero que esta web sea útil, que os acerque un poco más a la música que hacemos y que sea también un punto de encuentro. Las puertas están abiertas: si queréis escribirme, compartir una idea o proponer un proyecto, podéis hacerlo desde el apartado de contacto.</span></p><p class="sig">Vicent Mengual Caudeli</p></div>
+   <button type="button" class="btn rd" id="brd" aria-expanded="false" aria-controls="bfull"><span data-l="ca">Llegir l'article</span><span data-l="es">Leer el artículo</span></button>
+  </article>
+ </div>
+</section>
+
+<style>
+#contacte{background:var(--dark);color:var(--on-dark)}
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+.mail{font-family:var(--serif);font-size:clamp(24px,3.6vw,40px);font-weight:300;color:#fff;text-decoration:none;overflow-wrap:anywhere;display:inline-block;margin-top:20px}
+form{display:grid;gap:14px}
+label{font-size:14px;color:#b5b5b5;display:grid;gap:6px}
+input,textarea{font:16px Inter,sans-serif;padding:12px;background:#0f0f0f;border:1px solid #333;color:var(--on-dark);border-radius:2px}
+input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+form .btn{border:0;cursor:pointer;justify-self:start;font-size:15px}
+#ok{color:#fff;min-height:1.5em;margin:0}
+@media(max-width:800px){.ct{grid-template-columns:1fr}}
+footer{background:#000;color:#777;border-top:1px solid #1c1c1c;font-size:14px;padding:28px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+</style>
+<section id="contacte">
+ <div class="wrap ct">
+  <div>
+   <p class="kick"><span data-l="ca">Contacte</span><span data-l="es">Contacto</span></p>
+   <h2><span data-l="ca">Parlem de música</span><span data-l="es">Hablemos de música</span></h2>
+   <p style="color:#b5b5b5;max-width:42ch;margin-top:18px"><span data-l="ca">Per a concerts, direccions convidades, cursos o l'Acadèmia de Direcció.</span><span data-l="es">Para conciertos, direcciones invitadas, cursos o la Academia de Dirección.</span></p>
+   <a class="mail" href="mailto:vicent@vicentmengual.com">vicent@vicentmengual.com</a>
+  </div>
+  <form id="f">
+   <label><span><span data-l="ca">Nom</span><span data-l="es">Nombre</span></span><input id="nom" required></label>
+   <label><span><span data-l="ca">Correu</span><span data-l="es">Correo</span></span><input id="cor" type="email" required></label>
+   <label><span><span data-l="ca">Missatge</span><span data-l="es">Mensaje</span></span><textarea id="msg" rows="5" required></textarea></label>
+   <button class="btn" type="submit"><span data-l="ca">Enviar</span><span data-l="es">Enviar</span></button>
+   <p id="ok" aria-live="polite"></p>
+  </form>
+ </div>
+</section>
+<footer><div class="wrap"><span>© 2027 Vicent Mengual Caudeli · <span data-l="ca">Fotografies</span><span data-l="es">Fotografías</span>: Àlex Oltra, Natxo Francés, Víctor Valls</span><span>vicentmengual.com</span></div></footer>
+
+<script>
+{
+const groups=[
+ {i:"escut-uam",logo:1,n:"UAM Sant Francesc de Borja",c:{ca:"Gandia · Banda simfònica i orquestra",es:"Gandia · Banda sinfónica y orquesta"},d:{ca:"Societat centenària que el 2026 celebra 145 anys de banda.",es:"Sociedad centenaria que en 2026 celebra 145 años de banda."}},
+ {i:"escut-amev",logo:1,n:"Associació Musical d'El Verger",c:{ca:"El Verger · Banda",es:"El Verger · Banda"},d:{ca:"Segon premi al 137 CIBM «Ciutat de València».",es:"Segundo premio en el 137 CIBM «Ciutat de València»."}}
+];
+const ph={ca:"Foto pendent",es:"Foto pendiente"};
+const proj=[
+ {i:"campus-1",u:"https://www.campusmusical.es",n:{ca:"Campus Musical «Vicky Foods»",es:"Campus Musical «Vicky Foods»"},c:{ca:"Formació · Estiu",es:"Formación · Verano"},d:{ca:"Campus per a joves músics, amb professorat especialitzat i concert final.",es:"Campus para jóvenes músicos, con profesorado especializado y concierto final."},b:{ca:"Més informació",es:"Más información"}},
+ {i:"orquestra-esglesia",n:{ca:"Orquestra Simfònica «Victoria Fernández»",es:"Orquesta Sinfónica «Victoria Fernández»"},c:{ca:"Orquestra",es:"Orquesta"},d:{ca:"Orquestra simfònica de la qual és director i gestor.",es:"Orquesta sinfónica de la que es director y gestor."},b:{ca:"Més informació",es:"Más información"}},
+ {i:"logo-admuam",logo:1,u:"#academia",n:{ca:"ADMUAM · Acadèmia de Direcció Musical",es:"ADMUAM · Academia de Dirección Musical"},c:{ca:"Gandia · Curs 2026/27",es:"Gandia · Curso 2026/27"},d:{ca:"Formació en direcció: tècnica, lideratge i gestió emocional, amb Jornades finals amb José Rafael Pascual-Vilaplana.",es:"Formación en dirección: técnica, liderazgo y gestión emocional, con Jornadas finales con José Rafael Pascual-Vilaplana."},b:{ca:"Coneix l'acadèmia",es:"Conoce la academia"}}
+];
+const comp=[{"n":"Anem AMEV!","k":"p","g":["Pasdoble","Pasodoble"],"s":"anem-amev-partitura.pdf","p":"anem-amev-parts.pdf"},{"n":"Anna i Joanna","k":"p","g":["Pasdoble fester","Pasodoble festero"],"s":"anna-i-joanna-partitura.pdf","p":"anna-i-joanna-parts.pdf"},{"n":"Antoni Peris, Pare i President","k":"p","g":["Pasdoble","Pasodoble"],"s":"antoni-peris-pare-i-president-partitura.pdf","p":"antoni-peris-pare-i-president-parts.pdf"},{"n":"Emilio Falquet","k":"p","g":["Pasdoble dianer","Pasodoble dianero"],"s":"emilio-falquet-partitura.pdf","p":"emilio-falquet-parts.pdf"},{"n":"Karen","k":"p","g":["Pasdoble","Pasodoble"],"s":"karen-partitura.pdf","p":"karen-parts.pdf"},{"n":"La Marina de València","k":"p","g":["Pasdoble","Pasodoble"],"s":"la-marina-de-valencia-partitura.pdf","p":"la-marina-de-valencia-parts.pdf"},{"n":"Lluna García","k":"p","g":["Pasdoble","Pasodoble"],"s":"lluna-garcia-partitura.pdf","p":"lluna-garcia-parts.pdf"},{"n":"Lucia","k":"p","g":["Pasdoble","Pasodoble"],"s":"lucia-partitura.pdf","p":"lucia-parts.pdf"},{"n":"Marta Lozano Pérez","k":"p","g":["Pasdoble","Pasodoble"],"s":"marta-lozano-perez-partitura.pdf","p":"marta-lozano-perez-parts.pdf"},{"n":"Miquel Melis Sánchez","k":"p","g":["Pasdoble","Pasodoble"],"s":"miquel-melis-sanchez-partitura.pdf","p":"miquel-melis-sanchez-parts.pdf"},{"n":"Nace de Ti","k":"p","g":["Pasdoble","Pasodoble"],"s":"nace-de-ti-partitura.pdf","p":"nace-de-ti-parts.pdf"},{"n":"Nostra Presidenta","k":"p","g":["Pasdoble fester","Pasodoble festero"],"s":"nostra-presidenta-partitura.pdf","p":"nostra-presidenta-parts.pdf"},{"n":"Siu","k":"p","g":["Pasdoble de concert","Pasodoble de concierto"],"s":"siu-partitura.pdf","p":"siu-parts.pdf"},{"n":"Unió Musical Santa Cecília de l'Alqueria de la Comtessa","k":"p","g":["Pasdoble","Pasodoble"],"s":"unio-musical-santa-cecilia-de-l-alqueria-de-la-comtessa-partitura.pdf","p":"unio-musical-santa-cecilia-de-l-alqueria-de-la-comtessa-parts.pdf"},{"n":"Vicente Torres","k":"p","g":["Pasdoble","Pasodoble"],"s":"vicente-torres-partitura.pdf","p":"vicente-torres-parts.pdf"},{"n":"Victoria Fernández","k":"p","g":["Pasdoble","Pasodoble"],"s":"victoria-fernandez-partitura.pdf","p":"victoria-fernandez-parts.pdf"},{"n":"Xicranda","k":"p","g":["Pasdoble","Pasodoble"],"s":"xicranda-partitura.pdf","p":"xicranda-parts.pdf"},{"n":"Capità Pastor","k":"c","g":["Marxa cristiana","Marcha cristiana"],"s":"capita-pastor-partitura.pdf","p":"capita-pastor-parts.pdf"},{"n":"Endaura","k":"c","g":["Marxa cristiana","Marcha cristiana"],"s":"endaura-partitura.pdf","p":"endaura-parts.pdf"},{"n":"Flor de Lis","k":"c","g":["Marxa cristiana","Marcha cristiana"],"s":"flor-de-lis-partitura.pdf","p":"flor-de-lis-parts.pdf"},{"n":"Leima","k":"c","g":["Marxa cristiana","Marcha cristiana"],"s":"leima-partitura.pdf","p":"leima-parts.pdf"},{"n":"Mosqueters d'Oliva","k":"c","g":["Marxa cristiana","Marcha cristiana"],"s":"mosqueters-d-oliva-partitura.pdf","p":"mosqueters-d-oliva-parts.pdf"},{"n":"Xequiners","k":"c","g":["Marxa cristiana","Marcha cristiana"],"s":"xequiners-partitura.pdf","p":"xequiners-parts.pdf"},{"n":"Petius","k":"c","g":["Marxa cristiana","Marcha cristiana"],"s":"petius-partitura.pdf","p":"petius-parts.pdf"},{"n":"Trencacaps","k":"c","g":["Marxa cristiana","Marcha cristiana"],"s":"trencacaps-partitura.pdf","p":"trencacaps-parts.pdf"},{"n":"Al Peu de la Creu","k":"r","g":["Marxa de processó","Marcha de procesión"],"s":"al-peu-de-la-creu-partitura.pdf","p":"al-peu-de-la-creu-parts.pdf"},{"n":"Carmen","k":"r","g":["Marxa de processó","Marcha de procesión"],"s":"carmen-partitura.pdf","p":"carmen-parts.pdf"},{"n":"Hora Tertia","k":"r","g":["Marxa de processó","Marcha de procesión"],"s":"hora-tertia-partitura.pdf","p":"hora-tertia-parts.pdf"},{"n":"Mater Sepulchri","k":"r","g":["Marxa de processó","Marcha de procesión"],"s":"mater-sepulchri-partitura.pdf","p":"mater-sepulchri-parts.pdf"},{"n":"Abben Kadir","k":"m","g":["Marxa mora","Marcha mora"],"s":"abben-kadir-partitura.pdf","p":"abben-kadir-parts.pdf"},{"n":"Alcoferfers","k":"m","g":["Marxa mora","Marcha mora"],"s":"alcoferfers-partitura.pdf","p":"alcoferfers-parts.pdf"},{"n":"Bedu'iina","k":"m","g":["Marxa mora","Marcha mora"],"s":"bedu-iina-partitura.pdf","p":"bedu-iina-parts.pdf"},{"n":"Jun Fiktur","k":"m","g":["Marxa mora","Marcha mora"],"s":"jun-fiktur-partitura.pdf","p":"jun-fiktur-parts.pdf"},{"n":"Zahrat Jamila","k":"m","g":["Marxa mora","Marcha mora"],"s":"zahrat-jamila-partitura.pdf","p":"zahrat-jamila-parts.pdf"},{"n":"Or","k":"a","g":["Marxa reial · Trilogia Reial","Marcha real · Trilogía Real"],"s":"or-partitura.pdf","p":"or-parts.pdf"},{"n":"Encens","k":"a","g":["Marxa reial · Trilogia Reial","Marcha real · Trilogía Real"],"s":"encens-partitura.pdf","p":"encens-parts.pdf"},{"n":"Mirra","k":"a","g":["Marxa reial · Trilogia Reial","Marcha real · Trilogía Real"],"s":"mirra-partitura.pdf","p":"mirra-parts.pdf"},{"n":"Himne a Gandia","k":"a","g":["Himne · Música de Salvador Gea, orquestració pròpia","Himno · Música de Salvador Gea, orquestación propia"],"s":"himne-a-gandia-partitura.pdf","p":"himne-a-gandia-parts.pdf"},{"n":"Amigos para Siempre","k":"a","g":["Arranjament per a banda","Arreglo para banda"],"s":"amigos-para-siempre-partitura.pdf","p":"amigos-para-siempre-parts.pdf"},{"n":"Color Esperança","k":"a","g":["Arranjament per a banda","Arreglo para banda"],"s":"color-esperanca-partitura.pdf","p":"color-esperanca-parts.pdf"},{"n":"Jump / No te pido la luna","k":"a","g":["Arranjament per a banda","Arreglo para banda"],"s":"jump-no-te-pido-la-luna-partitura.pdf","p":"jump-no-te-pido-la-luna-parts.pdf"},{"n":"Uptown Funk","k":"a","g":["Arranjament per a banda","Arreglo para banda"],"s":"uptown-funk-partitura.pdf","p":"uptown-funk-parts.pdf"},{"n":"Nadales","k":"a","g":["Arranjament per a banda","Arreglo para banda"],"s":"nadales-partitura.pdf"},{"n":"Sergio Dalma","k":"a","g":["Arranjament per a banda","Arreglo para banda"],"s":"sergio-dalma-partitura.pdf"},{"n":"Universal Studios Theme","k":"a","g":["Arranjament per a banda","Arreglo para banda"],"s":"universal-studios-theme-partitura.pdf"}];
+const L=(o)=>`<span data-l="ca">${o.ca}</span><span data-l="es">${o.es}</span>`;
+const agenda=[
+ {d:"2027-01-05",t:{ca:"Cavalcada de Reis",es:"Cabalgata de Reyes"},l:{ca:"Carrers de Gandia",es:"Calles de Gandia"},e:"UAM"},
+ {d:"2027-01-30",t:{ca:"Concert",es:"Concierto"},l:{ca:"Auditori de l'AMEV · El Verger",es:"Auditorio de la AMEV · El Verger"},e:"AMEV"},
+ {d:"2027-02-25",t:{ca:"Concert a la Politècnica · Banda de 4t a 6é d'EEPP",es:"Concierto en la Politécnica · Banda de 4º a 6º de EEPP"},l:{ca:"Campus de Gandia de la Universitat Politècnica de València",es:"Campus de Gandia de la Universitat Politècnica de València"},e:"CPM Oliva"},
+ {d:"2027-02-28",t:{ca:"Concert del IV Certamen de Composició de Marxes de Processó",es:"Concierto del IV Certamen de Composición de Marchas de Procesión"},l:{ca:"Teatre Serrano · Gandia",es:"Teatro Serrano · Gandia"},e:"UAM"},
+ {d:"2027-03-05",t:{ca:"Concert de l'Orquestra de grau professional",es:"Concierto de la Orquesta de grado profesional"},l:{ca:"Seu de la Fundació Vicky Foods",es:"Sede de la Fundación Vicky Foods"},e:"CPM Oliva"},
+ {d:"2027-03-21",h:{ca:"Matí",es:"Mañana"},t:{ca:"Diumenge de Rams",es:"Domingo de Ramos"},l:{ca:"Carrers de Gandia",es:"Calles de Gandia"},e:"UAM"},
+ {d:"2027-03-25",h:{ca:"Nit",es:"Noche"},t:{ca:"Dijous Sant · Processó de la Germandat de Nuestra Señora de los Dolores i «Las Últimas Miradas»",es:"Jueves Santo · Procesión de la Hermandad de Nuestra Señora de los Dolores y «Las Últimas Miradas»"},l:{ca:"Carrers de Gandia",es:"Calles de Gandia"},e:"UAM"},
+ {d:"2027-03-26",h:{ca:"Nit",es:"Noche"},t:{ca:"Divendres Sant · Processó General",es:"Viernes Santo · Procesión General"},l:{ca:"Carrers de Gandia",es:"Calles de Gandia"},e:"UAM"},
+ {d:"2027-04-18",t:{ca:"Processó del Beat Andrés Hibernón",es:"Procesión del Beato Andrés Hibernón"},l:{ca:"Carrers de Gandia",es:"Calles de Gandia"},e:"UAM"},
+ {d:"2027-05-07",t:{ca:"Concert de Graduació · Banda de 4t a 6é d'EEPP",es:"Concierto de Graduación · Banda de 4º a 6º de EEPP"},l:{ca:"Auditori del Conservatori · Oliva",es:"Auditorio del Conservatorio · Oliva"},e:"CPM Oliva"},
+ {d:"2027-05-22",t:{ca:"Concert de la campanya «Excel·lent» de la Diputació de València",es:"Concierto de la campaña «Excel·lent» de la Diputació de València"},l:{ca:"Gandia",es:"Gandia"},e:"UAM"},
+ {d:"2027-05-30",t:{ca:"Processó del Corpus Christi",es:"Procesión del Corpus Christi"},l:{ca:"Carrers de Gandia",es:"Calles de Gandia"},e:"UAM"},
+ {d:"2027-06-09",t:{ca:"Concert de fi de curs · Orquestra amb el conjunt d'Elementals",es:"Concierto de fin de curso · Orquesta con el conjunto de Elementales"},l:{ca:"Auditori del Conservatori · Oliva",es:"Auditorio del Conservatorio · Oliva"},e:"CPM Oliva"},
+ {d:"2027-06-10",t:{ca:"Concert de fi de curs · Banda de 1r a 3r d'EEPP",es:"Concierto de fin de curso · Banda de 1º a 3º de EEPP"},l:{ca:"Lloc per confirmar",es:"Lugar por confirmar"},e:"CPM Oliva"},
+ {d:"2027-07-05",d2:"2027-07-09",t:{ca:"Jornades de Direcció Musical amb José Rafael Pascual-Vilaplana",es:"Jornadas de Dirección Musical con José Rafael Pascual-Vilaplana"},l:{ca:"Gandia",es:"Gandia"},e:"ADMUAM"},
+ {d:"2027-07-09",t:{ca:"Concert de cloenda del curs de direcció amb José Rafael Pascual-Vilaplana",es:"Concierto de clausura del curso de dirección con José Rafael Pascual-Vilaplana"},l:{ca:"Gandia",es:"Gandia"},e:"UAM"},
+ {d:"2027-08-08",t:{ca:"Concert de Festes",es:"Concierto de Fiestas"},l:{ca:"Plaça Concepció Giner Miquel · El Verger",es:"Plaça Concepció Giner Miquel · El Verger"},e:"AMEV"},
+ {d:"2027-10-04",t:{ca:"Processó de Sant Francesc de Borja",es:"Procesión de San Francisco de Borja"},l:{ca:"Carrers de Gandia",es:"Calles de Gandia"},e:"UAM"},
+ {d:"2027-11-13",t:{ca:"Concert de Santa Cecília",es:"Concierto de Santa Cecilia"},l:{ca:"Gandia",es:"Gandia"},e:"UAM"},
+ {d:"2027-12-11",t:{ca:"Concert de Nadal",es:"Concierto de Navidad"},l:{ca:"Gandia",es:"Gandia"},e:"UAM"}
+];
+{const M={ca:["gen","febr","març","abr","maig","juny","jul","ag","set","oct","nov","des"],es:["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"]};
+ const n=new Date(),today=`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`;
+ const up=agenda.filter(a=>(a.d2||a.d)>=today).sort((a,b)=>a.d<b.d?-1:1);
+ const el=document.getElementById('ag');
+ el.innerHTML=up.length?up.map((a,ix)=>{const [y,m,dd]=a.d.split('-').map(Number);const dd2=a.d2?Number(a.d2.split('-')[2]):0;return `<li${ix>7?' class="more" hidden':''}><div class="d"><b${dd2?" style=\"font-size:30px\"":""}>${dd}${dd2?'–'+dd2:''}</b><span>${L({ca:M.ca[m-1]+' '+y,es:M.es[m-1]+' '+y})}</span></div><div><h3>${L(a.t)}</h3><p>${L(a.l)}${a.h?' · '+L(a.h):''}</p></div><span class="tg">${a.e}</span></li>`}).join(''):`<li class="ag-empty">${L({ca:"Pròximament noves dates.",es:"Próximamente nuevas fechas."})}</li>`;
+ const agb=document.getElementById('agb');if(up.length>8){agb.hidden=false;agb.onclick=()=>{el.querySelectorAll('.more').forEach(x=>x.hidden=false);agb.hidden=true}}}
+document.getElementById('groups').innerHTML=groups.map(g=>`<article class="g"><div class="ph${g.logo?' logo':''}"><img src="img/${g.i}.jpg" alt="${g.logo?'Escut de ':''}${g.n}" loading="lazy"></div><div class="t"><em>${L(g.c)}</em><h3>${g.n}</h3><p>${L(g.d)}</p></div></article>`).join('');
+document.getElementById('proj').innerHTML=proj.map(p=>`<article class="pj"><div class="ph${p.logo?' logo':''}"><img src="img/${p.i}.jpg" alt="" loading="lazy"></div><div class="t"><em>${L(p.c)}</em><h3>${L(p.n)}</h3><p>${L(p.d)}</p><a class="btn" href="${p.u||'#contacte'}"${p.u&&p.u[0]!=='#'?' target="_blank" rel="noopener"':''}>${p.u&&p.u[0]!=='#'?L({ca:"Visita campusmusical.es",es:"Visita campusmusical.es"}):L(p.b)}</a></div></article>`).join('');
+const cats=[["all",{ca:"Totes",es:"Todas"}],["p",{ca:"Pasdobles",es:"Pasodobles"}],["c",{ca:"Marxes cristianes",es:"Marchas cristianas"}],["m",{ca:"Marxes mores",es:"Marchas moras"}],["r",{ca:"Marxes de processó",es:"Marchas de procesión"}],["a",{ca:"Himnes i arranjaments",es:"Himnos y arreglos"}]];
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fl=document.getElementById('cfilter');
+fl.innerHTML=cats.map(([k,l],i)=>`<button type="button" data-k="${k}" aria-pressed="${i?'false':'true'}">${L(l)} <b>${k==='all'?comp.length:comp.filter(c=>c.k===k).length}</b></button>`).join('');
+const drawComp=k=>{document.getElementById('comp').innerHTML=comp.filter(c=>k==='all'||c.k===k).map(c=>`<div class="cp"><div><h3>${esc(c.n)}</h3><small>${L({ca:esc(c.g[0]),es:esc(c.g[1])})}</small></div><div class="dls"><a class="dl" href="pdf/${encodeURIComponent(c.s)}" target="_blank" rel="noopener">↓ ${L({ca:"Partitura",es:"Partitura"})}</a>${c.p?`<a class="dl" href="pdf/${encodeURIComponent(c.p)}" target="_blank" rel="noopener">↓ ${L({ca:"Parts",es:"Partes"})}</a>`:''}</div></div>`).join('')};
+fl.onclick=e=>{const b=e.target.closest('button');if(!b)return;fl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawComp(b.dataset.k)};
+drawComp('all');
+document.getElementById('gal').innerHTML=['dirigint-1','campus-6','orquestra-esglesia','campus-3','dirigint-3','campus-5','banda-exterior','teatre','campus-7','concert-aire-lliure','campus-0','dirigint-4','campus-2','concert-1','dirigint-2','escenari'].map(f=>`<div class="ph"><img src="img/${f}.jpg" alt="Vicent Mengual en concert" loading="lazy"></div>`).join('');
+const CIBM={ca:"Associació Musical d'El Verger · 137 CIBM «Ciutat de València»",es:"Associació Musical d'El Verger · 137 CIBM «Ciutat de València»"};
+const vids=[
+ {id:"YXpLeMDoaIw",t:"Anem AMEV!",s:CIBM},
+ {id:"uXDPlk09wmc",t:"Euphonika",s:CIBM},
+ {id:"VPBXy5x47D0",t:"Viento del Pueblo",s:CIBM},
+ {id:"Zrb1dI3G6po",st:950,t:{ca:"Concert de Nadal 2022",es:"Concierto de Navidad 2022"},s:{ca:"Orquestra Simfònica «Victoria Fernández»",es:"Orquesta Sinfónica «Victoria Fernández»"}},
+ {id:"QvC5WuLeILw",t:"Pas de deux",s:{ca:"Jove Orquestra Simfònica de la FSMCV",es:"Jove Orquestra Simfònica de la FSMCV"}},
+ {id:"QnnylVCov1g",t:{ca:"Mendelssohn · Simfonia núm. 4 «Italiana», III i IV",es:"Mendelssohn · Sinfonía n.º 4 «Italiana», III y IV"},s:{ca:"Felix Mendelssohn · Tercer i quart moviments",es:"Felix Mendelssohn · Tercer y cuarto movimientos"}},
+ {id:"uLNihG-pZck",st:733,t:{ca:"Schubert · Simfonia núm. 5, I i II",es:"Schubert · Sinfonía n.º 5, I y II"},s:{ca:"Franz Schubert · Primer i segon moviments",es:"Franz Schubert · Primer y segundo movimientos"}},
+ {id:"WZJF9c3gHc8",t:"Petius",s:{ca:"Marxa cristiana · AMSCA · Director convidat",es:"Marcha cristiana · AMSCA · Director invitado"}},
+ {id:"T1yXJdraK_Q",t:"Trencacaps",s:{ca:"Marxa cristiana",es:"Marcha cristiana"}},
+ {id:"r0uwSfgtrfI",t:"Endaura",s:{ca:"Marxa cristiana · AAMO · Director convidat",es:"Marcha cristiana · AAMO · Director invitado"}},
+ {id:"7pOLnDbYdEA",t:"Flor de Lis",s:{ca:"Marxa cristiana",es:"Marcha cristiana"}},
+ {id:"r0uwSfgtrfI",t:"Endaura",s:{ca:"Marxa cristiana · AAMO · Director convidat",es:"Marcha cristiana · AAMO · Director invitado"}}
+];
+const T=x=>typeof x==='string'?esc(x):L(x);
+const vEl=document.getElementById('vids');
+vEl.innerHTML=vids.map((v,k)=>`<div class="vid"><div class="ph"><button type="button" data-k="${k}" aria-label="Reproduir ${esc(typeof v.t==='string'?v.t:v.t.ca)}"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy"><span></span></button></div><h3>${T(v.t)}</h3><p>${L(v.s)}</p><a href="https://www.youtube.com/watch?v=${v.id}${v.st?'&t='+v.st+'s':''}" target="_blank" rel="noopener">${L({ca:"Veure a YouTube",es:"Ver en YouTube"})} ↗</a></div>`).join('');
+vEl.onclick=e=>{const b=e.target.closest('button[data-k]');if(!b)return;const v=vids[b.dataset.k];b.parentNode.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1${v.st?'&start='+v.st:''}" title="${esc(typeof v.t==='string'?v.t:v.t.ca)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`};
+
+const root=document.documentElement,bc=document.getElementById('b-ca'),be=document.getElementById('b-es');
+function setLang(l){root.lang=l;bc.setAttribute('aria-pressed',l==='ca');be.setAttribute('aria-pressed',l==='es');try{localStorage.setItem('lang',l)}catch(e){}}
+try{const s=localStorage.getItem('lang');if(s)setLang(s)}catch(e){}
+bc.onclick=()=>setLang('ca');be.onclick=()=>setLang('es');
+
+const nav=document.getElementById('nav'),menu=document.getElementById('menu');
+menu.onclick=()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)};
+nav.querySelectorAll('a').forEach(a=>a.onclick=()=>nav.classList.remove('open'));
+
+const gal=document.getElementById('gal');
+const step=d=>gal.scrollBy({left:d*gal.clientWidth*.8,behavior:'smooth'});
+document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);
+gal.tabIndex=0;gal.onkeydown=e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)};
+
+{const b=document.getElementById('brd'),f=document.getElementById('bfull');b.onclick=()=>{const o=f.hidden;f.hidden=!o;b.setAttribute('aria-expanded',o);b.innerHTML=o?L({ca:'Tancar',es:'Cerrar'}):L({ca:"Llegir l'article",es:'Leer el artículo'});if(!o)document.getElementById('benvinguda').scrollIntoView({block:'start'})};if(location.hash==='#benvinguda'){f.hidden=false;b.setAttribute('aria-expanded','true');b.innerHTML=L({ca:'Tancar',es:'Cerrar'})}}
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+ const es=root.lang==='es';
+ document.getElementById('ok').textContent=es?'Formulario de prueba: en la web definitiva llegará a vicent@vicentmengual.com.':'Formulari de prova: a la web definitiva arribarà a vicent@vicentmengual.com.';
+ e.target.reset()});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#nom,#cor,#msg').forEach(e=>{was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

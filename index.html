@@ -46,6 +46,10 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
 .lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .menu{display:none;background:none;border:0;color:var(--on-dark);font-size:26px;width:44px;height:44px;cursor:pointer}
 @media(max-width:1080px){nav{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);padding:8px 20px 20px;border-bottom:1px solid var(--line)}nav.open{display:flex}nav a{padding:12px 0;font-size:17px;border-bottom:1px solid var(--line)}.menu{display:block;margin-left:auto}.lang{margin-left:0}}
+
+/* seccio sola en pestanya nova */
+body.single > section{display:none}
+body.single > section.on{display:block;min-height:calc(100vh - 64px - 80px)}
 </style>
 <header>
  <div class="wrap">
@@ -497,5 +501,21 @@ document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#nom,#cor,#msg').forEach(e=>{was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+
+<script>
+(function(){
+ var links=[].slice.call(document.querySelectorAll('#nav a'));
+ var q=new URLSearchParams(location.search).get('s');
+ links.forEach(function(a){var id=a.getAttribute('href').slice(1);a.setAttribute('href','./?s='+id);a.setAttribute('target','_blank');a.setAttribute('rel','noopener');a.dataset.sec=id;});
+ if(!q)return;
+ var sec=document.getElementById(q); if(!sec||sec.tagName!=='SECTION')return;
+ document.body.classList.add('single'); sec.classList.add('on');
+ links.forEach(function(a){if(a.dataset.sec===q){a.style.opacity=1;a.style.fontWeight=600;a.style.textDecoration='underline';a.style.textUnderlineOffset='6px';}});
+ var logo=document.querySelector('header .brand'); if(logo)logo.setAttribute('href','./');
+ var t=sec.querySelector('h2'); if(t){var sp=t.querySelector('[data-l="'+(document.documentElement.lang||'ca')+'"]');document.title=(sp||t).textContent+' · Vicent Mengual-Caudeli';}
+ document.querySelectorAll('body.single a[href^="#"]').forEach(function(a){var id=a.getAttribute('href').slice(1);var el=document.getElementById(id);if(el&&!sec.contains(el)){a.setAttribute('href','./?s='+id);}});
+ window.scrollTo(0,0);
+})();
+</script>
 </body>
 </html>

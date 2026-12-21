@@ -9,21 +9,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:#fff;--ink:#141414;--mute:#5d5d5d;--line:#e3e3e3;--gold:var(--ink);--inv:var(--bg);--dark:#000;--on-dark:#fff;--serif:"Inter Tight",Inter,system-ui,sans-serif}
-:root[data-theme=dark]{--bg:#0b0b0b;--ink:#f5f5f5;--mute:#9a9a9a;--line:#262626}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121212;--ink:#efece6;--mute:#a7a39b;--line:#2b2a27}}
+:root{color-scheme:light dark;--bg:#fff;--ink:#141414;--mute:#5d5d5d;--line:#e3e3e3;--gold:var(--ink);--inv:var(--bg);--dark:var(--bg);--on-dark:var(--ink);--alt:#f4f4f4;--serif:"Inter Tight",Inter,system-ui,sans-serif}
+:root[data-theme=dark]{--bg:#0b0b0b;--ink:#f5f5f5;--mute:#9a9a9a;--line:#262626;--alt:#141414}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b0b0b;--ink:#f5f5f5;--mute:#9a9a9a;--line:#262626;--alt:#141414}}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 html[lang=ca] [data-l=es],html[lang=es] [data-l=ca]{display:none}
 h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.05;letter-spacing:-.02em;margin:0}
-header,.hero,#agrupacions,#contacte,.card.new{--gold:#fff;--inv:#000}
 h2{font-size:clamp(34px,5vw,52px)}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
 section{padding:88px 0}
 a{color:inherit}
 .kick{color:var(--mute);font-size:14px;font-weight:500;margin:0 0 14px}
-.hero .kick,#agrupacions .kick,#contacte .kick{color:#9a9a9a}
 .ph{background:#161616;color:#6f6f6f;display:grid;place-items:center;font-size:13px;text-align:center}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -31,17 +29,17 @@ a{color:inherit}
 <body>
 
 <style>
-header{position:sticky;top:0;z-index:10;background:rgba(0,0,0,.92);backdrop-filter:blur(8px);color:var(--on-dark)}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);color:var(--ink);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:20px;height:64px}
 .logo{font-family:var(--serif);font-size:22px;text-decoration:none;white-space:nowrap}
 .logo{font-weight:600;letter-spacing:-.01em}.logo b{font-weight:300}
 nav{display:flex;gap:22px;margin-left:auto;font-size:14px}
 nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
-.lang{display:flex;border:1px solid #333;border-radius:20px;overflow:hidden}
+.lang{display:flex;border:1px solid var(--line);border-radius:20px;overflow:hidden}
 .lang button{background:none;border:0;color:var(--on-dark);font:600 13px Inter,sans-serif;padding:8px 12px;min-height:36px;cursor:pointer}
-.lang button[aria-pressed=true]{background:#fff;color:#000}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .menu{display:none;background:none;border:0;color:var(--on-dark);font-size:26px;width:44px;height:44px;cursor:pointer}
-@media(max-width:900px){nav{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:#000;padding:8px 20px 20px}nav.open{display:flex}nav a{padding:12px 0;font-size:17px;border-bottom:1px solid #1c1c1c}.menu{display:block;margin-left:auto}.lang{margin-left:0}}
+@media(max-width:900px){nav{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);padding:8px 20px 20px;border-bottom:1px solid var(--line)}nav.open{display:flex}nav a{padding:12px 0;font-size:17px;border-bottom:1px solid var(--line)}.menu{display:block;margin-left:auto}.lang{margin-left:0}}
 </style>
 <header>
  <div class="wrap">
@@ -65,13 +63,13 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
 </header>
 
 <style>
-.hero{background:var(--dark);color:var(--on-dark);padding:0}
+.hero{background:var(--bg);color:var(--ink);padding:0;border-bottom:1px solid var(--line)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center;min-height:min(86vh,760px);padding-top:40px;padding-bottom:40px}
 .hero h1{font-size:clamp(52px,8vw,104px);letter-spacing:-.01em}
 .hero h1 i{font-style:normal;font-weight:300}
-.hero .role{font-size:18px;color:#b5b5b5;margin:22px 0 32px;max-width:30em}
+.hero .role{font-size:18px;color:var(--mute);margin:22px 0 32px;max-width:30em}
 .btn{display:inline-block;background:var(--gold);color:var(--inv);text-decoration:none;font-weight:600;padding:14px 26px;border-radius:2px;min-height:44px}
-.btn.o{background:none;color:var(--on-dark);border:1px solid #444;margin-left:10px}
+.btn.o{background:none;color:var(--ink);border:1px solid var(--ink);margin-left:10px}
 .portrait{aspect-ratio:4/5;position:relative;border-radius:2px;overflow:hidden}
 .portrait img,.ph img{width:100%;height:100%;object-fit:cover;display:block}
 .portrait img{object-position:50% 30%}
@@ -137,16 +135,16 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
 </section>
 
 <style>
-#agrupacions{background:var(--dark);color:var(--on-dark)}
-.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:2px;margin-top:44px;background:#222}
-.g{background:var(--dark);display:flex;flex-direction:column}
+#agrupacions{background:var(--alt);color:var(--ink)}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;margin-top:44px}
+.g{background:var(--bg);display:flex;flex-direction:column;border:1px solid var(--line)}
 .g .ph{aspect-ratio:3/2}
 .g .ph.logo{background:#fff;padding:18px}
 .g .ph.logo img{object-fit:contain}
 .g div.t{padding:24px 24px 30px}
 .g h3{font-size:28px;margin-bottom:8px}
-.g p{color:#a5a5a5;margin:0;font-size:15px}
-.g em{display:block;color:#8a8a8a;font-style:normal;font-size:13px;font-weight:500;margin-bottom:10px}
+.g p{color:var(--mute);margin:0;font-size:15px}
+.g em{display:block;color:var(--mute);font-style:normal;font-size:13px;font-weight:500;margin-bottom:10px}
 </style>
 <section id="agrupacions">
  <div class="wrap">
@@ -177,26 +175,26 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
 </section>
 
 <style>
-#academia{background:var(--dark);color:var(--on-dark)}
+#academia{background:var(--alt);color:var(--ink)}
 .ac{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:start}
-.ac .lead3{font-family:var(--serif);font-weight:300;font-size:clamp(22px,2.8vw,30px);line-height:1.3;margin:20px 0 0;color:#fff}
-.ac p{color:#b5b5b5}
-.pill{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:#2a2a2a;margin-top:32px}
-.pill div{background:var(--dark);padding:20px 18px}
-.pill b{display:block;font-family:var(--serif);font-size:20px;color:#fff;margin-bottom:6px}
-.pill div>span{font-size:14px;color:#9a9a9a}
-.adlogo{background:#fff;padding:20px 24px;margin-bottom:24px}
+.ac .lead3{font-family:var(--serif);font-weight:300;font-size:clamp(22px,2.8vw,30px);line-height:1.3;margin:20px 0 0;color:var(--ink)}
+.ac p{color:var(--mute)}
+.pill{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:32px}
+.pill div{background:var(--bg);padding:20px 18px}
+.pill b{display:block;font-family:var(--serif);font-size:20px;color:var(--ink);margin-bottom:6px}
+.pill div>span{font-size:14px;color:var(--mute)}
+.adlogo{background:#fff;padding:20px 24px;margin-bottom:24px;border:1px solid var(--line)}
 .adlogo img{display:block;width:100%;height:auto}
-.jd{border:1px solid #fff;padding:30px}
-.jd .k2{font-size:13px;color:#9a9a9a;margin:0 0 10px}
-.jd h3{font-size:clamp(28px,3.4vw,40px);color:#fff}
-.jd .when{font-family:var(--serif);font-size:24px;font-weight:300;margin:14px 0 0;color:#fff}
-.ses{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;background:#2a2a2a}
-.ses li{background:var(--dark);padding:14px 6px;text-align:center}
-.ses b{display:block;font-family:var(--serif);font-size:28px;font-weight:300;color:#fff}
-.ses span{font-size:12px;color:#9a9a9a}
-.sp{margin-top:28px;font-size:14px;color:#9a9a9a}
-.sp strong{color:#fff;font-weight:500}
+.jd{border:1px solid var(--ink);padding:30px;background:var(--bg)}
+.jd .k2{font-size:13px;color:var(--mute);margin:0 0 10px}
+.jd h3{font-size:clamp(28px,3.4vw,40px);color:var(--ink)}
+.jd .when{font-family:var(--serif);font-size:24px;font-weight:300;margin:14px 0 0;color:var(--ink)}
+.ses{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.ses li{background:var(--bg);padding:14px 6px;text-align:center}
+.ses b{display:block;font-family:var(--serif);font-size:28px;font-weight:300;color:var(--ink)}
+.ses span{font-size:12px;color:var(--mute)}
+.sp{margin-top:28px;font-size:14px;color:var(--mute)}
+.sp strong{color:var(--ink);font-weight:500}
 @media(max-width:860px){.ac{grid-template-columns:1fr}}
 @media(max-width:560px){.pill{grid-template-columns:1fr}.ses{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
@@ -212,7 +210,7 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
     <div><b><span data-l="ca">Nivell I</span><span data-l="es">Nivel I</span></b><span><span data-l="ca">Curs 2026/27. El curs vinent, Nivell II</span><span data-l="es">Curso 2026/27. El próximo curso, Nivel II</span></span></div>
     <div><b>Gandia</b><span><span data-l="ca">Carrer Abat Sola, 32</span><span data-l="es">Calle Abad Sola, 32</span></span></div>
    </div>
-   <p class="kick" style="margin-top:32px;color:#9a9a9a"><span data-l="ca">Pròximes sessions · 2027</span><span data-l="es">Próximas sesiones · 2027</span></p>
+   <p class="kick" style="margin-top:32px"><span data-l="ca">Pròximes sessions · 2027</span><span data-l="es">Próximas sesiones · 2027</span></p>
    <ol class="ses"><li><b>17</b><span><span data-l="ca">gen</span><span data-l="es">ene</span></span></li><li><b>14</b><span><span data-l="ca">febr</span><span data-l="es">feb</span></span></li><li><b>7</b><span><span data-l="ca">març</span><span data-l="es">mar</span></span></li><li><b>25</b><span><span data-l="ca">abr</span><span data-l="es">abr</span></span></li><li><b>16</b><span><span data-l="ca">maig</span><span data-l="es">may</span></span></li><li><b>20</b><span><span data-l="ca">juny</span><span data-l="es">jun</span></span></li></ol>
   </div>
   <div>
@@ -221,7 +219,7 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
     <p class="k2"><span data-l="ca">Cloenda del curs</span><span data-l="es">Clausura del curso</span></p>
     <h3><span data-l="ca">Jornades de Direcció Musical</span><span data-l="es">Jornadas de Dirección Musical</span></h3>
     <p class="when"><span data-l="ca">Del 5 al 9 de juliol de 2027</span><span data-l="es">Del 5 al 9 de julio de 2027</span></p>
-    <p><span data-l="ca">Cinc dies intensius amb el mestre <strong style='color:#fff;font-weight:500'>José Rafael Pascual-Vilaplana</strong> i la banda de la UAM, amb alumnes actius i oients. Concert de cloenda el divendres 9 de juliol, dins del cicle «Una Mar de Músiques» de l'Ajuntament de Gandia.</span><span data-l="es">Cinco días intensivos con el maestro <strong style='color:#fff;font-weight:500'>José Rafael Pascual-Vilaplana</strong> y la banda de la UAM, con alumnos activos y oyentes. Concierto de clausura el viernes 9 de julio, dentro del ciclo «Una Mar de Músiques» del Ajuntament de Gandia.</span></p>
+    <p><span data-l="ca">Cinc dies intensius amb el mestre <strong style='font-weight:500'>José Rafael Pascual-Vilaplana</strong> i la banda de la UAM, amb alumnes actius i oients. Concert de cloenda el divendres 9 de juliol, dins del cicle «Una Mar de Músiques» de l'Ajuntament de Gandia.</span><span data-l="es">Cinco días intensivos con el maestro <strong style='font-weight:500'>José Rafael Pascual-Vilaplana</strong> y la banda de la UAM, con alumnos activos y oyentes. Concierto de clausura el viernes 9 de julio, dentro del ciclo «Una Mar de Músiques» del Ajuntament de Gandia.</span></p>
     <a class="btn" href="#contacte" style="margin-top:12px"><span data-l="ca">Sol·licita informació</span><span data-l="es">Solicita información</span></a>
    </div>
    <p class="sp"><span data-l="ca">Amb el suport de</span><span data-l="es">Con el apoyo de</span> <strong>Fundació Vicky Foods</strong>, <strong>Hotel Borgia</strong> <span data-l="ca">i</span><span data-l="es">y</span> <strong>Teika</strong>.</p>
@@ -239,6 +237,7 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
 .ag h3{font-size:clamp(20px,2.4vw,26px)}
 .ag p{margin:4px 0 0;color:var(--mute);font-size:15px}
 .ag .tg{font-size:12px;font-weight:600;border:1px solid var(--ink);border-radius:20px;padding:5px 12px;white-space:nowrap}
+.ag li[hidden]{display:none}
 .ag-empty{color:var(--mute);margin-top:24px}
 .agb{margin-top:28px;border:0;cursor:pointer;font-size:15px}
 @media(max-width:600px){.ag li{grid-template-columns:72px minmax(0,1fr)}.ag .tg{grid-column:2;justify-self:start}.ag .d b{font-size:36px}}
@@ -253,20 +252,20 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
 </section>
 
 <style>
-#composicions{background:var(--dark);color:var(--on-dark)}
-.comp{margin-top:40px;border-top:1px solid #333}
-.cp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 24px;align-items:center;padding:22px 0;border-bottom:1px solid #333}
+#composicions{background:var(--alt);color:var(--ink)}
+.comp{margin-top:40px;border-top:2px solid var(--ink)}
+.cp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 24px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
 .cp h3{font-size:clamp(24px,3vw,32px)}
-.cp small{display:block;color:#8a8a8a;font-size:14px;margin-top:6px}
-.dl{display:inline-flex;align-items:center;gap:8px;border:1px solid #fff;color:#fff;text-decoration:none;padding:11px 18px;min-height:44px;font-weight:500;font-size:14px;white-space:nowrap}
-.dl:hover{background:#fff;color:#000}
+.cp small{display:block;color:var(--mute);font-size:14px;margin-top:6px}
+.dl{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;padding:11px 18px;min-height:44px;font-weight:500;font-size:14px;white-space:nowrap}
+.dl:hover{background:var(--ink);color:var(--bg)}
 .dls{display:flex;gap:8px;flex-wrap:wrap}
-.lead2{color:#b5b5b5;margin:16px 0 0;max-width:52ch}
+.lead2{color:var(--mute);margin:16px 0 0;max-width:52ch}
 .cf{display:flex;gap:8px;overflow-x:auto;margin-top:28px;padding-bottom:4px}
-.cf button{flex:none;background:none;border:1px solid #444;color:#ddd;font:500 14px Inter,sans-serif;padding:10px 16px;min-height:44px;border-radius:22px;cursor:pointer}
-.cf button b{font-weight:400;color:#888;margin-left:4px}
-.cf button[aria-pressed=true]{background:#fff;color:#000;border-color:#fff}
-.cf button[aria-pressed=true] b{color:#666}
+.cf button{flex:none;background:none;border:1px solid var(--line);color:var(--ink);font:500 14px Inter,sans-serif;padding:10px 16px;min-height:44px;border-radius:22px;cursor:pointer}
+.cf button b{font-weight:400;color:var(--mute);margin-left:4px}
+.cf button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cf button[aria-pressed=true] b{color:var(--line)}
 @media(max-width:560px){.cp{grid-template-columns:1fr}}
 </style>
 <section id="composicions">
@@ -299,7 +298,7 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
 </section>
 
 <style>
-#galeria{background:#f2f2f2;color:#141414;padding-bottom:60px}
+#galeria{background:var(--alt);color:var(--ink);padding-bottom:60px}
 :root[data-theme=dark] #galeria{background:#141414;color:var(--ink)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) #galeria{background:#141414;color:var(--ink)}}
 .gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:36px;padding-bottom:12px}
@@ -340,7 +339,7 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
 </section>
 
 <style>
-#blog{background:#f2f2f2;color:#141414}
+#blog{background:var(--alt);color:var(--ink)}
 :root[data-theme=dark] #blog{background:#141414;color:var(--ink)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) #blog{background:#141414;color:var(--ink)}}
 .post{max-width:760px;margin-top:40px;border-top:2px solid currentColor;padding-top:28px}
@@ -367,17 +366,17 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
 </section>
 
 <style>
-#contacte{background:var(--dark);color:var(--on-dark)}
+#contacte{background:var(--bg);color:var(--ink)}
 .ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
-.mail{font-family:var(--serif);font-size:clamp(24px,3.6vw,40px);font-weight:300;color:#fff;text-decoration:none;overflow-wrap:anywhere;display:inline-block;margin-top:20px}
+.mail{font-family:var(--serif);font-size:clamp(24px,3.6vw,40px);font-weight:300;color:var(--ink);text-decoration:none;overflow-wrap:anywhere;display:inline-block;margin-top:20px}
 form{display:grid;gap:14px}
-label{font-size:14px;color:#b5b5b5;display:grid;gap:6px}
-input,textarea{font:16px Inter,sans-serif;padding:12px;background:#0f0f0f;border:1px solid #333;color:var(--on-dark);border-radius:2px}
+label{font-size:14px;color:var(--mute);display:grid;gap:6px}
+input,textarea{font:16px Inter,sans-serif;padding:12px;background:var(--bg);border:1px solid var(--line);color:var(--ink);border-radius:2px}
 input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 form .btn{border:0;cursor:pointer;justify-self:start;font-size:15px}
-#ok{color:#fff;min-height:1.5em;margin:0}
+#ok{color:var(--ink);min-height:1.5em;margin:0}
 @media(max-width:800px){.ct{grid-template-columns:1fr}}
-footer{background:#000;color:#777;border-top:1px solid #1c1c1c;font-size:14px;padding:28px 0}
+footer{background:var(--alt);color:var(--mute);border-top:1px solid var(--line);font-size:14px;padding:28px 0}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 </style>
 <section id="contacte">
@@ -385,7 +384,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   <div>
    <p class="kick"><span data-l="ca">Contacte</span><span data-l="es">Contacto</span></p>
    <h2><span data-l="ca">Parlem de música</span><span data-l="es">Hablemos de música</span></h2>
-   <p style="color:#b5b5b5;max-width:42ch;margin-top:18px"><span data-l="ca">Per a concerts, direccions convidades, cursos o l'Acadèmia de Direcció.</span><span data-l="es">Para conciertos, direcciones invitadas, cursos o la Academia de Dirección.</span></p>
+   <p style="color:var(--mute);max-width:42ch;margin-top:18px"><span data-l="ca">Per a concerts, direccions convidades, cursos o l'Acadèmia de Direcció.</span><span data-l="es">Para conciertos, direcciones invitadas, cursos o la Academia de Dirección.</span></p>
    <a class="mail" href="mailto:vicent@vicentmengual.com">vicent@vicentmengual.com</a>
   </div>
   <form id="f">

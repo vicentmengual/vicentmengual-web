@@ -392,6 +392,13 @@ input,textarea{font:16px Inter,sans-serif;padding:12px;background:var(--bg);bord
 input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 form .btn{border:0;cursor:pointer;justify-self:start;font-size:15px}
 #ok{color:var(--ink);min-height:1.5em;margin:0}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.cm{max-width:760px;margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+.cm h4{font-size:20px;font-weight:600;margin:0 0 14px}.cmn{color:var(--mute);font-weight:400}
+.cml{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:18px}.cml li{border-left:2px solid var(--ink);padding-left:14px}
+.cml p{margin:0;font-size:16px;line-height:1.6}.cmh{font-size:14px!important;color:var(--mute)}.cmh strong{color:var(--ink)}
+.cm0{color:var(--mute);font-size:15px;margin:0 0 18px}
+.cmf{max-width:560px}.cms{min-height:1.4em;margin:0;font-size:15px}.cmi{margin:0;font-size:13px;color:var(--mute)}
 @media(max-width:800px){.ct{grid-template-columns:1fr}}
 footer{background:var(--alt);color:var(--mute);border-top:1px solid var(--line);font-size:14px;padding:28px 0}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
@@ -409,6 +416,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
    <label><span><span data-l="ca">Nom</span><span data-l="es">Nombre</span></span><input id="nom" required></label>
    <label><span><span data-l="ca">Correu</span><span data-l="es">Correo</span></span><input id="cor" type="email" required></label>
    <label><span><span data-l="ca">Missatge</span><span data-l="es">Mensaje</span></span><textarea id="msg" rows="5" required></textarea></label>
+   <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
    <button class="btn" type="submit"><span data-l="ca">Enviar</span><span data-l="es">Enviar</span></button>
    <p id="ok" aria-live="polite"></p>
   </form>
@@ -502,10 +510,39 @@ document.getElementById('prev').onclick=()=>step(-1);document.getElementById('ne
 gal.tabIndex=0;gal.onkeydown=e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)};
 
 {const b=document.getElementById('brd'),f=document.getElementById('bfull');b.onclick=()=>{const o=f.hidden;f.hidden=!o;b.setAttribute('aria-expanded',o);b.innerHTML=o?L({ca:'Tancar',es:'Cerrar'}):L({ca:"Llegir l'article",es:'Leer el artículo'});if(!o)document.getElementById('benvinguda').scrollIntoView({block:'start'})};if(location.hash==='#benvinguda'){f.hidden=false;b.setAttribute('aria-expanded','true');b.innerHTML=L({ca:'Tancar',es:'Cerrar'})}}
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
- const es=root.lang==='es';
- document.getElementById('ok').textContent=es?'Formulario de prueba: en la web definitiva llegará a vicent@vicentmengual.com.':'Formulari de prova: a la web definitiva arribarà a vicent@vicentmengual.com.';
- e.target.reset()});
+const W3K='1dd4d945-598f-4885-84fe-73a5ac1bae7d',W3U='https://api.web3forms.com/submit';
+const w3send=async(data)=>{const r=await fetch(W3U,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.assign({access_key:W3K},data))});const j=await r.json().catch(()=>({}));if(!r.ok||!j.success)throw new Error(j.message||'error');return j};
+document.getElementById('f').addEventListener('submit',async e=>{e.preventDefault();
+ const es=root.lang==='es',ok=document.getElementById('ok'),f=e.target,b=f.querySelector('button[type=submit]');
+ if(f.botcheck&&f.botcheck.checked)return;
+ b.disabled=true;ok.textContent=es?'Enviando…':'Enviant…';
+ try{await w3send({subject:'Missatge des de vicentmengual.com',from_name:'Web vicentmengual.com',name:document.getElementById('nom').value,email:document.getElementById('cor').value,message:document.getElementById('msg').value});
+  ok.textContent=es?'¡Gracias! He recibido tu mensaje y te responderé pronto.':'Gràcies! He rebut el teu missatge i et respondré prompte.';f.reset()}
+ catch(err){ok.textContent=es?'No se ha podido enviar. Escríbeme a vicent@vicentmengual.com.':"No s'ha pogut enviar. Escriu-me a vicent@vicentmengual.com."}
+ finally{b.disabled=false}});
+// Comentaris del blog (moderats: s'afegeixen a COMMENTS quan Vicent els aprova)
+const COMMENTS={};
+const escC=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const B=(ca,es)=>`<span data-l="ca">${ca}</span><span data-l="es">${es}</span>`;
+document.querySelectorAll('article.post').forEach(a=>{const id=a.id,title=(a.querySelector('h3 [data-l=ca]')||{}).textContent||id,list=COMMENTS[id]||[];
+ const box=document.createElement('div');box.className='cm';
+ box.innerHTML=`<h4>${B('Comentaris','Comentarios')}${list.length?` <span class="cmn">(${list.length})</span>`:''}</h4>`+
+ (list.length?`<ol class="cml">${list.map(c=>`<li><p class="cmh"><strong>${escC(c.n)}</strong> · ${escC(c.d)}</p><p>${escC(c.t)}</p></li>`).join('')}</ol>`:`<p class="cm0">${B('Encara no hi ha comentaris. Sigues el primer!','Todavía no hay comentarios. ¡Sé el primero!')}</p>`)+
+ `<form class="cmf" novalidate><label><span>${B('Nom','Nombre')}</span><input name="name" required maxlength="80" autocomplete="name"></label>
+ <label><span>${B('Comentari','Comentario')}</span><textarea name="message" rows="4" required maxlength="2000"></textarea></label>
+ <label><span>${B('Correu (opcional, no es publica)','Correo (opcional, no se publica)')}</span><input name="email" type="email" autocomplete="email"></label>
+ <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+ <button class="btn" type="submit">${B('Enviar comentari','Enviar comentario')}</button>
+ <p class="cms" aria-live="polite"></p><p class="cmi">${B('Els comentaris es publiquen després de revisar-los.','Los comentarios se publican tras revisarlos.')}</p></form>`;
+ a.appendChild(box);
+ box.querySelector('form').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,st=f.querySelector('.cms'),es=root.lang==='es',b=f.querySelector('button');
+  if(f.botcheck.checked)return;
+  if(!f.elements['name'].value.trim()||!f.message.value.trim()){st.textContent=es?'Escribe tu nombre y el comentario.':'Escriu el teu nom i el comentari.';return}
+  b.disabled=true;st.textContent=es?'Enviando…':'Enviant…';
+  try{await w3send({subject:'Comentari al blog: '+title,from_name:'Blog vicentmengual.com',name:f.elements['name'].value.trim(),email:f.email.value.trim()||undefined,message:f.message.value.trim(),article:id+' · '+location.origin+'/#'+id});
+   st.textContent=es?'¡Gracias! Tu comentario aparecerá cuando lo revise.':'Gràcies! El teu comentari apareixerà quan el revise.';f.reset()}
+  catch(err){st.textContent=es?'No se ha podido enviar. Inténtalo más tarde.':"No s'ha pogut enviar. Torna-ho a provar més tard."}
+  finally{b.disabled=false}})});
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#nom,#cor,#msg').forEach(e=>{was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
